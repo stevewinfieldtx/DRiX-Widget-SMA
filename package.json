@@ -1,0 +1,22 @@
+{
+  "name": "drix-widget-sma",
+  "version": "0.1.0",
+  "description": "DRiX-Widget-SMA — multi-tenant voice-first Subject Matter Agent for solution pages with TDE atom write-back",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js",
+    "check": "node --check server/server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "openai": "^4.79.4",
+    "pg": "^8.13.3"
+  }
+}
